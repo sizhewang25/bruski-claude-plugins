@@ -62,6 +62,15 @@
       ]
     },
     {
+      "name": "contacts",
+      "description": "Inspect and merge duplicate iCloud contacts through Mac Contacts, with backups, verified scans, and local vCard review tools. Live operations require a Contacts connector or desktop automation; local review requires Python 3.9+.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/icloud-contacts-cleanup"
+      ]
+    },
+    {
       "name": "projects",
       "description": "Project schedule skills: keep a multi-project Gantt in an Obsidian vault (Dataview + Mermaid moving-window charts), cascade delays through dependencies, review what's due or overdue, and sync dated items with Todoist. Requires the Dataview plugin with JavaScript queries enabled, and python3.",
       "source": "./",

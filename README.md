@@ -219,6 +219,7 @@ it, run `git pull --ff-only`, then rerun it with the same choices.
 | `todoist` | `todoist-cli` | Manage Todoist via the `td` CLI (requires `npm install -g @doist/todoist-cli` and `td auth login`) |
 | `documents` | `md-to-pdf` | Markdown → styled PDF via headless Chrome (**macOS only; requires Google Chrome** and python3 ≥ 3.9; Python deps self-install into `~/Library/Caches/md-to-pdf/`) |
 | `writing` | `collaborative-writing` | Turn the author's ideas, dictated notes or drafts into clear, evidence-backed writing in their own voice |
+| `contacts` | `icloud-contacts-cleanup` | Inspect and merge iCloud duplicates in Mac Contacts; back up, verify scans, and audit exported vCards (desktop automation or a Contacts connector for live operations; Python 3.9+ for local review) |
 | `projects` | `project-gantt` | Multi-project Gantt in the Obsidian vault: schedule review, delay cascades, Todoist sync (python3; Dataview with JS queries; ships the `gantt-window.js` renderer in `assets/`) |
 
 Installing a skill does not install external tools or transfer credentials.
