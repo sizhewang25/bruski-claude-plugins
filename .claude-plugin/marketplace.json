@@ -90,6 +90,15 @@
         "./skills/project-gantt",
         "./skills/focus-mode"
       ]
+    },
+    {
+      "name": "tooling",
+      "description": "Explicitly invoked shared skill authoring, pull requests and verified full-device sync.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/bruski-skill-creator"
+      ]
     }
   ]
 }
