@@ -44,6 +44,15 @@
       ]
     },
     {
+      "name": "research",
+      "description": "Import papers into Zotero Desktop collections, check for duplicates and verify local PDF attachments.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/zotero-import"
+      ]
+    },
+    {
       "name": "documents",
       "description": "Document export skills: convert Markdown files to polished, print-ready PDFs via headless Google Chrome. macOS only; requires Google Chrome and python3 >= 3.9.",
       "source": "./",
