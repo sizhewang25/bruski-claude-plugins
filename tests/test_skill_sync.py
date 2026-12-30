@@ -162,8 +162,10 @@ class LegacyInstallerTests(Base):
                          sorted(TASK_SKILLS))
         self.ok(self.sb.run('--agent', 'both', script='install-skills.py'))
         for target in (self.sb.codex, self.sb.claude):
-            for name in ('collaborative-writing', 'md-to-pdf', 'todoist-cli', 'manage-inbox-notes'):
+            for name in ('collaborative-writing', 'md-to-pdf', 'todoist-cli', 'manage-inbox-notes',
+                         'focus-mode', 'grill-me', 'todoist-local'):
                 self.assertTrue((target / name / 'SKILL.md').is_file(), target / name)
+            self.assertTrue((target / 'todoist-local' / 'scripts' / 'task_api.py').is_file())
         script = self.sb.codex / 'md-to-pdf' / 'scripts' / 'md_to_pdf.py'
         self.assertTrue(os.access(script, os.X_OK), 'executable bit preserved')
         before = tree_snapshot(self.sb.home)
@@ -227,8 +229,8 @@ class SyncTests(Base):
         self.assertTrue((self.sb.claude / 'brand-new' / 'SKILL.md').is_file())
         self.ok(selective.run('sync'))
         self.assertFalse((selective.codex / 'brand-new').exists())
-        self.assertEqual([p.name for p in selective.codex.iterdir() if not p.name.startswith('.')],
-                         ['collaborative-writing'])
+        self.assertEqual(sorted(p.name for p in selective.codex.iterdir() if not p.name.startswith('.')),
+                         ['collaborative-writing', 'grill-me'])
         self.assertEqual(selective.head(), self.sb.git(self.sb.author, 'rev-parse', 'HEAD').strip())
 
     def test_two_openclaw_profiles_and_conflict_preserves_all(self):
@@ -510,7 +512,7 @@ class SkillContentTests(unittest.TestCase):
         catalog = json.loads((REPO / '.claude-plugin' / 'marketplace.json').read_text())
         groups = {p['name']: p['skills'] for p in catalog['plugins']}
         self.assertIn('documents', groups)
-        self.assertEqual(groups['writing'], ['./skills/collaborative-writing'])
+        self.assertEqual(groups['writing'], ['./skills/collaborative-writing', './skills/grill-me'])
         for path in [s for skills in groups.values() for s in skills]:
             folder = REPO / path
             text = (folder / 'SKILL.md').read_text()
