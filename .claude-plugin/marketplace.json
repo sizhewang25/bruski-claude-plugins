@@ -36,11 +36,12 @@
     },
     {
       "name": "todoist",
-      "description": "Todoist skills: manage tasks, projects, labels, filters, sections, comments, and reminders via the official `td` CLI (@doist/todoist-cli).",
+      "description": "Manage Todoist with the official td CLI or use a standalone Python client for task lookup, creation, updates and project moves.",
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/todoist-cli"
+        "./skills/todoist-cli",
+        "./skills/todoist-local"
       ]
     },
     {
@@ -63,11 +64,12 @@
     },
     {
       "name": "writing",
-      "description": "Writing skills: collaborate with the author to turn ideas, dictated notes, or drafts into clear, evidence-backed writing in their own voice.",
+      "description": "Writing skills: shape the author's ideas and drafts into clear writing in their own voice, and deliver personalized English comedy roasts on request.",
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/collaborative-writing"
+        "./skills/collaborative-writing",
+        "./skills/grill-me"
       ]
     },
     {
@@ -81,11 +83,12 @@
     },
     {
       "name": "projects",
-      "description": "Project schedule skills: keep a multi-project Gantt in an Obsidian vault (Dataview + Mermaid moving-window charts), cascade delays through dependencies, review what's due or overdue, and sync dated items with Todoist. Requires the Dataview plugin with JavaScript queries enabled, and python3.",
+      "description": "Project execution skills: focused work sessions with accountability and distraction management, plus multi-project Gantt schedules in Obsidian, delay cascades, schedule reviews, and Todoist sync. Gantt schedules require Dataview with JavaScript queries enabled and python3.",
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/project-gantt"
+        "./skills/project-gantt",
+        "./skills/focus-mode"
       ]
     }
   ]
