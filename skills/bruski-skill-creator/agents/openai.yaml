@@ -1,0 +1,5 @@
+interface:
+  display_name: "Bruski Skill Creator"
+  short_description: "Build, review and sync shared skills by request"
+policy:
+  allow_implicit_invocation: false
