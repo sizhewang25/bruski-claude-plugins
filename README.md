@@ -217,6 +217,7 @@ it, run `git pull --ff-only`, then rerun it with the same choices.
 | `tasks` | `task-create`, `task-read`, `task-update`, `task-list`, `task-complete`, `task-discard` | Task documentation workflow (plan/todo/report/lesson) |
 | `obsidian` | `brain-find`, `manage-inbox-notes` | Find any note or diary in the Bruski Brain vault from anywhere (vault path saved per device in `~/.config/bruski-skills/brain-vault.json`); process and distribute inbox notes into the knowledge base |
 | `todoist` | `todoist-cli` | Manage Todoist via the `td` CLI (requires `npm install -g @doist/todoist-cli` and `td auth login`) |
+| `research` | `zotero-import` | Import papers into existing personal Zotero collections and verify stored PDFs. Requires Zotero Desktop with local API, Python 3.9+ and Poppler. Writes require local authorization and the Python environment of `zotero-mcp-server` (tested with 0.18.0). |
 | `documents` | `md-to-pdf` | Markdown → styled PDF via headless Chrome (**macOS only; requires Google Chrome** and python3 ≥ 3.9; Python deps self-install into `~/Library/Caches/md-to-pdf/`) |
 | `writing` | `collaborative-writing` | Turn the author's ideas, dictated notes or drafts into clear, evidence-backed writing in their own voice |
 | `contacts` | `icloud-contacts-cleanup` | Inspect and merge iCloud duplicates in Mac Contacts; back up, verify scans, and audit exported vCards (desktop automation or a Contacts connector for live operations; Python 3.9+ for local review) |
